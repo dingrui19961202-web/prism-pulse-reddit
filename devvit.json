@@ -1,6 +1,6 @@
 {
   "$schema": "https://developers.reddit.com/schema/config-file.v1.json",
-  "name": "prism-pulse",
+  "name": "prism-pulse-daily1",
   "post": {
     "dir": "dist/client",
     "entrypoints": {
@@ -22,7 +22,9 @@
     "redis": true,
     "reddit": {
       "enable": true,
-      "asUser": ["SUBMIT_COMMENT"]
+      "asUser": [
+        "SUBMIT_COMMENT"
+      ]
     }
   },
   "menu": {
@@ -50,5 +52,8 @@
   "scripts": {
     "dev": "vite build --watch",
     "build": "vite build"
+  },
+  "dev": {
+    "subreddit": "prism_pulse_dail_dev2"
   }
 }
